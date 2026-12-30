@@ -1,0 +1,5 @@
+scope,receipt,token,time_ms
+dock-1,R1,load-44,1080
+dock-1,R2,load-45,1130
+dock-1,R3,load-45,1140
+dock-2,R4,load-45,1130
