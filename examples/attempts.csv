@@ -1,0 +1,7 @@
+scope,attempt,token,time_ms
+dock-1,send-A,load-44,1000
+dock-1,send-B,load-44,1050
+dock-1,send-C,load-45,1100
+dock-1,send-D,load-45,1100
+dock-2,send-E,load-45,1100
+dock-2,send-F,load-46,1100
